@@ -1,0 +1,7 @@
+{
+  "name": "ljg-calendar",
+  "description": "macOS Calendar read/write via AppleScript for Claude Code",
+  "author": {
+    "name": "lijigang"
+  }
+}

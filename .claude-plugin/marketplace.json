@@ -1,0 +1,18 @@
+{
+  "name": "ljg-calendar",
+  "description": "macOS Calendar read/write via AppleScript",
+  "owner": {
+    "name": "lijigang"
+  },
+  "metadata": {
+    "description": "Read and write macOS Calendar events via AppleScript. Supports natural language date parsing, image OCR for event extraction, and smart date inference.",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "ljg-calendar",
+      "source": "./",
+      "description": "Query upcoming events or add new events to macOS Calendar using natural language or images."
+    }
+  ]
+}
